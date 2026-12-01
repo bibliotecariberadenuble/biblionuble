@@ -1,19 +1,20 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "news": {
-    "title": "Isabel Allende presenta su nueva novela y se reúne con jóvenes lectores",
-    "summary": "La escritora chilena presentó La hora antes del alba en la Feria del Libro de Guadalajara, en México. Este 30 de noviembre conversará con estudiantes en el encuentro Mil Jóvenes con Isabel Allende.",
-    "source": "El Cabildo",
-    "date": "2026-11-30",
-    "url": "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/"
+    "title": "La Feria del Libro de Guadalajara distingue a Ediciones Ekaré",
+    "summary": "La feria mexicana entregó el Homenaje al Mérito Editorial a Ekaré por su trayectoria en la literatura infantil y juvenil. El sello nació en Caracas en 1978 para publicar historias que reflejaran la realidad latinoamericana.",
+    "source": "La Vanguardia",
+    "date": "2026-12-01",
+    "url": "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html"
   },
   "anniversary": {
-    "title": "1835 · Nace Mark Twain, autor de Las aventuras de Tom Sawyer",
-    "summary": "El 30 de noviembre nació Samuel Langhorne Clemens, conocido como Mark Twain. Su infancia a orillas del río Misisipi inspiró el mundo de Tom Sawyer y Huckleberry Finn.",
-    "source": "Biblioteca del Congreso de Estados Unidos",
-    "url": "https://www.loc.gov/item/today-in-history/november-30/"
+    "title": "1886 · Nace Rex Stout, creador del detective Nero Wolfe",
+    "summary": "El 1 de diciembre nació el escritor estadounidense Rex Stout. Su personaje Nero Wolfe apareció por primera vez en 1934 y protagonizó una serie de historias policiales.",
+    "source": "Sociedad Histórica de Kansas",
+    "url": "https://www.kansashistory.gov/kansapedia/rex-stout/12217"
   },
   "recentNews": [
+    "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html",
     "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/",
     "https://efe.com/cultura/2026-11-29/colombia-declara-bien-cultural-maquina-escribir-garcia-marquez/",
     "https://aquitedateamos.cl/libros-ciencia-y-musica-la-feria-del-libro-beauchef-continua-este-viernes-y-sabado-con-entrada-liberada/",
