@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "news": {
-    "title": "La Feria del Libro de Guadalajara distingue a Ediciones Ekaré",
-    "summary": "La feria mexicana entregó el Homenaje al Mérito Editorial a Ekaré por su trayectoria en la literatura infantil y juvenil. El sello nació en Caracas en 1978 para publicar historias que reflejaran la realidad latinoamericana.",
-    "source": "La Vanguardia",
+    "title": "La Cruz abre su Feria del Libro con actividades para toda la familia",
+    "summary": "Del 2 al 6 de diciembre, la plaza comunal de La Cruz, en la provincia de Quillota, reunirá más de 30 actividades. El programa incluye cuentacuentos, teatro infantil y la premiación de un concurso literario escolar.",
+    "source": "Hora 25 · TVN",
     "date": "2026-12-01",
-    "url": "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html"
+    "url": "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades"
   },
   "anniversary": {
-    "title": "1886 · Nace Rex Stout, creador del detective Nero Wolfe",
-    "summary": "El 1 de diciembre nació el escritor estadounidense Rex Stout. Su personaje Nero Wolfe apareció por primera vez en 1934 y protagonizó una serie de historias policiales.",
-    "source": "Sociedad Histórica de Kansas",
-    "url": "https://www.kansashistory.gov/kansapedia/rex-stout/12217"
+    "title": "2 de diciembre de 1817: nace el escritor argentino José Mármol",
+    "summary": "José Mármol nació en Buenos Aires y escribió «Amalia», una de las primeras novelas argentinas, que apareció por entregas en 1851. Años después dirigió la Biblioteca Nacional de su país.",
+    "source": "Biblioteca Nacional Mariano Moreno (Argentina)",
+    "url": "https://www.bn.gov.ar/noticias/2-de-diciembre-de-1817-nace-jose-marmol"
   },
   "recentNews": [
+    "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades",
     "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html",
     "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/",
     "https://efe.com/cultura/2026-11-29/colombia-declara-bien-cultural-maquina-escribir-garcia-marquez/",
