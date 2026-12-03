@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "news": {
-    "title": "La Cruz abre su Feria del Libro con actividades para toda la familia",
-    "summary": "Del 2 al 6 de diciembre, la plaza comunal de La Cruz, en la provincia de Quillota, reunirá más de 30 actividades. El programa incluye cuentacuentos, teatro infantil y la premiación de un concurso literario escolar.",
-    "source": "Hora 25 · TVN",
-    "date": "2026-12-01",
-    "url": "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades"
+    "title": "Una biblioteca itinerante de Cantabria llevará libros sobre discapacidad a escuelas",
+    "summary": "La iniciativa parte este 3 de diciembre en Renedo, España, con 60 libros protagonizados por personas con discapacidad y dirigidos a niñas y niños de 3 a 12 años. La colección recorrerá bibliotecas y escuelas de la zona.",
+    "source": "Desde Cantabria",
+    "date": "2026-12-03",
+    "url": "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas"
   },
   "anniversary": {
-    "title": "2 de diciembre de 1817: nace el escritor argentino José Mármol",
-    "summary": "José Mármol nació en Buenos Aires y escribió «Amalia», una de las primeras novelas argentinas, que apareció por entregas en 1851. Años después dirigió la Biblioteca Nacional de su país.",
-    "source": "Biblioteca Nacional Mariano Moreno (Argentina)",
-    "url": "https://www.bn.gov.ar/noticias/2-de-diciembre-de-1817-nace-jose-marmol"
+    "title": "3 de diciembre de 1894: fallece Robert Louis Stevenson",
+    "summary": "El escritor escocés murió en Samoa el 3 de diciembre de 1894. Su novela «La isla del tesoro» apareció primero por entregas y se publicó como libro en 1883.",
+    "source": "Museo Robert Louis Stevenson",
+    "url": "https://stevensonmuseum.org/robert-louis-stevenson/the-works/publications-timeline/"
   },
   "recentNews": [
+    "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas",
     "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades",
     "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html",
     "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/",
