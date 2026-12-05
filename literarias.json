@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "news": {
-    "title": "Copiapó premia a 21 estudiantes en el concurso Cuentos Breves del Norte de Chile",
-    "summary": "Estudiantes de 5° a 8° básico fueron premiados el 3 de diciembre en el Centro Cultural Atacama. Durante la ceremonia se presentaron dramatizaciones de los cuentos ganadores.",
-    "source": "Tierramarillano",
-    "date": "2026-12-04",
-    "url": "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/"
+    "title": "El Festival del Cuento de Los Silos reúne a familias en torno a la narración oral",
+    "summary": "La edición número 31 del festival se extenderá hasta el 7 de diciembre en Tenerife, España. El programa incluye cuentacuentos para guaguas y talleres para disfrutar en familia.",
+    "source": "Radio Nacional de España · RTVE",
+    "date": "2026-12-05",
+    "url": "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/"
   },
   "anniversary": {
-    "title": "4 de diciembre de 1875: nace Rainer Maria Rilke",
-    "summary": "El poeta nació en Praga y comenzó a escribir cuando aún estaba en el colegio. Entre sus obras están «Elegías de Duino» y «Sonetos a Orfeo», publicadas en 1923.",
-    "source": "Museo Histórico Alemán",
-    "url": "https://www.dhm.de/lemo/biografie/rainer-maria-rilke"
+    "title": "5 de diciembre de 1830: nace Christina Rossetti",
+    "summary": "La poeta inglesa nació en Londres y escribió sus primeros versos en 1842. En 1872 publicó «Sing-Song», un libro de poemas para niñas y niños ilustrado por Arthur Hughes.",
+    "source": "Academia de Poetas Estadounidenses",
+    "url": "https://poets.org/poet/christina-rossetti"
   },
   "recentNews": [
+    "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/",
     "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/",
     "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas",
     "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades",
