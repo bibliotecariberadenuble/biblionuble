@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "news": {
-    "title": "La Furia del Libro de Verano anuncia un taller de poesía para jóvenes",
-    "summary": "La feria se realizará del 17 al 20 de diciembre en el Centro Cultural Gabriela Mistral, en Santiago, con entrada liberada. Entre sus actividades, el escritor colombiano Josué Cabrera ofrecerá un taller de poesía para jóvenes.",
-    "source": "24 Horas · TVN",
-    "date": "2026-12-05",
-    "url": "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados"
+    "title": "Una biblioteca infantil de Zaragoza invita a escuchar cuentos y crear en familia",
+    "summary": "La Biblioteca Infantil de Cuarte de Huerva, en España, prepara una jornada de lectura para niñas y niños de 3 a 8 años. El 10 de diciembre podrán escuchar «La familia de Basilia» y crear su propio árbol de Navidad.",
+    "source": "Eco de Zaragoza",
+    "date": "2026-12-07",
+    "url": "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/"
   },
   "anniversary": {
-    "title": "6 de diciembre de 1658: fallece Baltasar Gracián",
-    "summary": "El escritor español murió en Tarazona. Su obra «El Criticón» se publicó en tres partes, entre 1651 y 1657.",
-    "source": "Biblioteca Virtual Miguel de Cervantes",
-    "url": "https://www.cervantesvirtual.com/portales/baltasar_gracian/autor_cronologia/"
+    "title": "7 de diciembre de 1873: nace Willa Cather",
+    "summary": "La escritora estadounidense nació en Virginia y creció en Nebraska, cuyos paisajes y comunidades inmigrantes inspiraron sus novelas. Ganó el Premio Pulitzer por «Uno de los nuestros».",
+    "source": "Servicio de Parques Nacionales de Estados Unidos",
+    "url": "https://home.nps.gov/people/willa-cather.htm"
   },
   "recentNews": [
+    "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/",
     "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados",
     "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/",
     "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/",
