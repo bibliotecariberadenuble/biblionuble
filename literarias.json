@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "news": {
-    "title": "La Feria del Libro de Valparaíso ofrecerá cuentacuentos en lengua de señas",
-    "summary": "Del 11 al 13 de diciembre, la feria se realizará con entrada liberada en el Parque Cultural de Valparaíso. El sábado habrá cuentacuentos y teatro de sombras para niñas, niños y jóvenes sordos.",
-    "source": "Pindoor",
-    "date": "2026-12-07",
-    "url": "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia"
+    "title": "La UNESCO presenta en Guadalajara un estudio sobre cómo se enseña a leer",
+    "summary": "El estudio presentado en la Feria del Libro de Guadalajara observó clases de primero y segundo básico en 21 escuelas de México. En la segunda visita, la lectura en voz alta guiada por docentes fue más frecuente que en la primera.",
+    "source": "UNESCO",
+    "date": "2026-12-09",
+    "url": "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para"
   },
   "anniversary": {
-    "title": "El 8 de diciembre de 1894 nació James Thurber",
-    "summary": "El escritor y dibujante estadounidense nació en Columbus, Ohio. Entre sus obras para público infantil están «The 13 Clocks» y «The Wonderful O».",
-    "source": "Thurber House · Museo James Thurber",
-    "url": "https://www.thurberhouse.org/james-thurber/"
+    "title": "El 9 de diciembre de 1916 falleció Natsume Sōseki",
+    "summary": "El escritor japonés fue profesor antes de dedicarse a la literatura. Su primera novela, «Soy un gato», apareció por entregas a partir de 1905.",
+    "source": "Biblioteca de la Universidad de Tōhoku",
+    "url": "https://www.library.tohoku.ac.jp/en/collections/soseki/about.html"
   },
   "recentNews": [
+    "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para",
     "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia",
     "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/",
     "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados",
