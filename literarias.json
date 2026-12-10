@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "news": {
-    "title": "La UNESCO presenta en Guadalajara un estudio sobre cómo se enseña a leer",
-    "summary": "El estudio presentado en la Feria del Libro de Guadalajara observó clases de primero y segundo básico en 21 escuelas de México. En la segunda visita, la lectura en voz alta guiada por docentes fue más frecuente que en la primera.",
-    "source": "UNESCO",
-    "date": "2026-12-09",
-    "url": "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para"
+    "title": "La Feria del Libro de Valparaíso homenajeará al poeta y músico Mauricio Redolés",
+    "summary": "El viernes 11 de diciembre, Mauricio Redolés conversará con la poeta Alejandra González Celis en el Parque Cultural de Valparaíso. El homenaje incluirá una presentación acústica con guitarra, acordeón y violín.",
+    "source": "El Mostrador Cultura",
+    "date": "2026-12-10",
+    "url": "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/"
   },
   "anniversary": {
-    "title": "El 9 de diciembre de 1916 falleció Natsume Sōseki",
-    "summary": "El escritor japonés fue profesor antes de dedicarse a la literatura. Su primera novela, «Soy un gato», apareció por entregas a partir de 1905.",
-    "source": "Biblioteca de la Universidad de Tōhoku",
-    "url": "https://www.library.tohoku.ac.jp/en/collections/soseki/about.html"
+    "title": "Gabriela Mistral recibió el Nobel de Literatura el 10 de diciembre de 1945",
+    "summary": "La poeta chilena recibió el premio en Estocolmo, Suecia. En la ceremonia, la Academia Sueca destacó las canciones y rondas para la infancia que Mistral reunió en «Ternura».",
+    "source": "Memoria Chilena · Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-96132.html"
   },
   "recentNews": [
+    "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
     "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para",
     "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia",
     "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/",
