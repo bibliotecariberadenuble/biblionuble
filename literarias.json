@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "news": {
-    "title": "Bibliotecas de Bogotá impulsan un concurso infantil de cuentos e ilustración",
-    "summary": "El concurso invita a niñas, niños y adolescentes de 8 a 14 años de tres sectores de Bogotá a crear relatos o ilustraciones inspirados en la Navidad. La iniciativa incluye talleres gratuitos de escritura e ilustración para participantes desde los seis años.",
-    "source": "Secretaría de Cultura, Recreación y Deporte de Bogotá",
-    "date": "2026-12-10",
-    "url": "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso"
+    "title": "La Biblioteca Nacional explora el vínculo entre los animales y la literatura chilena",
+    "summary": "La muestra reúne fotografías, cartas e ilustraciones que muestran cómo los animales acompañaron e inspiraron a escritoras y escritores chilenos. Estudiantes de la Universidad de Chile prepararon la exposición, que estará abierta hasta marzo de 2027.",
+    "source": "Biblioteca Nacional de Chile",
+    "date": "2026-12-09",
+    "url": "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el"
   },
   "anniversary": {
-    "title": "El 11 de diciembre nació la escritora mexicana Elena Garro",
-    "summary": "Elena Garro nació en Puebla, México, el 11 de diciembre de 1916. Escribió cuentos y obras de teatro, y su novela «Los recuerdos del porvenir» recibió el Premio Xavier Villaurrutia en 1963.",
-    "source": "Coordinación General de Bibliotecas de Coahuila",
-    "url": "https://web.coahuilabibliotecas.gob.mx/ciencia09-23.html"
+    "title": "El 12 de diciembre nació el novelista Gustave Flaubert",
+    "summary": "Gustave Flaubert nació el 12 de diciembre de 1821 en Ruán, Francia. El escritor revisaba sus textos varias veces y entre sus obras se cuentan «Madame Bovary» y «Tres cuentos».",
+    "source": "Archivo Luis David Cruz Ocampo, Universidad de Concepción",
+    "url": "https://archivoldco.udec.cl/index.php/Flaubert,-Gustave,-1821-1880"
   },
   "recentNews": [
+    "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
     "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
     "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para",
