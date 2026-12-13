@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "news": {
-    "title": "La Biblioteca Nacional explora el vínculo entre los animales y la literatura chilena",
-    "summary": "La muestra reúne fotografías, cartas e ilustraciones que muestran cómo los animales acompañaron e inspiraron a escritoras y escritores chilenos. Estudiantes de la Universidad de Chile prepararon la exposición, que estará abierta hasta marzo de 2027.",
-    "source": "Biblioteca Nacional de Chile",
-    "date": "2026-12-09",
-    "url": "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el"
+    "title": "Una novela sobre la privacidad digital gana el Premio Diafebus de Novela Juvenil",
+    "summary": "La novela «Viral», de Benjamín Martínez Sanchis, recibió el premio en Valencia, España. La historia sigue a una profesora que descubre que una foto manipulada circula de celular en celular y plantea preguntas sobre la privacidad en redes sociales.",
+    "source": "elDiario.es · Comunitat Valenciana",
+    "date": "2026-12-13",
+    "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html"
   },
   "anniversary": {
-    "title": "El 12 de diciembre nació el novelista Gustave Flaubert",
-    "summary": "Gustave Flaubert nació el 12 de diciembre de 1821 en Ruán, Francia. El escritor revisaba sus textos varias veces y entre sus obras se cuentan «Madame Bovary» y «Tres cuentos».",
-    "source": "Archivo Luis David Cruz Ocampo, Universidad de Concepción",
-    "url": "https://archivoldco.udec.cl/index.php/Flaubert,-Gustave,-1821-1880"
+    "title": "El 13 de diciembre nació la escritora argentina Beatriz Guido",
+    "summary": "Beatriz Guido nació el 13 de diciembre de 1922 en Rosario, Argentina. Escribió cuentos, novelas y guiones de cine, y su primera novela, «La casa del ángel», llegó a la pantalla en 1957.",
+    "source": "Biblioteca Nacional Mariano Moreno de Argentina",
+    "url": "https://www.bn.gov.ar/noticias/13-de-diciembre-de-1922-nace-beatriz-guido"
   },
   "recentNews": [
+    "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
     "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
     "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
@@ -33,7 +34,6 @@
     "https://www.latercera.com/publirreportajes/noticia/mas-de-55-millones-de-libros-y-160-bibliotecas-viva-leer-copec-se-consolida-como-uno-de-los-programas-de-fomento-lector-mas-grandes-de-chile/",
     "https://www.excelsior.com.mx/cultura/italia-llevara-potencia-editorial-y-cultural-fil-guadalajara",
     "https://www.estrellavalpo.cl/impresa/2026/11/24/full/cuerpo-principal/15/",
-    "https://hoychivilcoy.com/2026/11/23/feria-del-libro-reunio-a-escritores-lectores-editoriales-y-amantes-de-la-cultura/",
-    "https://camaradellibro.cl/camara-chilena-del-libro-abre-convocatoria-para-el-tradicional-premio-a-la-edicion-2026/"
+    "https://hoychivilcoy.com/2026/11/23/feria-del-libro-reunio-a-escritores-lectores-editoriales-y-amantes-de-la-cultura/"
   ]
 }
