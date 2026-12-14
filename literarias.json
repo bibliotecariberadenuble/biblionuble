@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "news": {
-    "title": "Una novela sobre la privacidad digital gana el Premio Diafebus de Novela Juvenil",
-    "summary": "La novela «Viral», de Benjamín Martínez Sanchis, recibió el premio en Valencia, España. La historia sigue a una profesora que descubre que una foto manipulada circula de celular en celular y plantea preguntas sobre la privacidad en redes sociales.",
-    "source": "elDiario.es · Comunitat Valenciana",
-    "date": "2026-12-13",
-    "url": "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html"
+    "title": "La Librería Crisis de Valparaíso cumple 35 años",
+    "summary": "Marilen Llancaqueo contó que el archivo de la librería ingresó al registro chileno del programa Memoria del Mundo de la Unesco. La librería también reúne a lectores para conversar sobre literatura mapuche en el Mapuclub.",
+    "source": "El Mostrador",
+    "date": "2026-12-14",
+    "url": "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/"
   },
   "anniversary": {
-    "title": "El 13 de diciembre nació la escritora argentina Beatriz Guido",
-    "summary": "Beatriz Guido nació el 13 de diciembre de 1922 en Rosario, Argentina. Escribió cuentos, novelas y guiones de cine, y su primera novela, «La casa del ángel», llegó a la pantalla en 1957.",
-    "source": "Biblioteca Nacional Mariano Moreno de Argentina",
-    "url": "https://www.bn.gov.ar/noticias/13-de-diciembre-de-1922-nace-beatriz-guido"
+    "title": "El 14 de diciembre murió el poeta Vicente Aleixandre",
+    "summary": "El poeta español, integrante de la Generación del 27, murió en Madrid el 14 de diciembre de 1984. Recibió el Nobel de Literatura en 1977 y solía organizar tertulias literarias en su casa.",
+    "source": "Instituto Cervantes",
+    "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/tetuan_vicente_aleixandre.htm"
   },
   "recentNews": [
+    "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/",
     "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
     "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
     "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
@@ -33,7 +34,6 @@
     "https://www.siempre.mx/2026/11/los-desafios-del-presente-marcaran-la-participacion-de-la-unam-en-la-fil-guadalajara-2026/",
     "https://www.latercera.com/publirreportajes/noticia/mas-de-55-millones-de-libros-y-160-bibliotecas-viva-leer-copec-se-consolida-como-uno-de-los-programas-de-fomento-lector-mas-grandes-de-chile/",
     "https://www.excelsior.com.mx/cultura/italia-llevara-potencia-editorial-y-cultural-fil-guadalajara",
-    "https://www.estrellavalpo.cl/impresa/2026/11/24/full/cuerpo-principal/15/",
-    "https://hoychivilcoy.com/2026/11/23/feria-del-libro-reunio-a-escritores-lectores-editoriales-y-amantes-de-la-cultura/"
+    "https://www.estrellavalpo.cl/impresa/2026/11/24/full/cuerpo-principal/15/"
   ]
 }
