@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "news": {
-    "title": "La Librería Crisis de Valparaíso cumple 35 años",
-    "summary": "Marilen Llancaqueo contó que el archivo de la librería ingresó al registro chileno del programa Memoria del Mundo de la Unesco. La librería también reúne a lectores para conversar sobre literatura mapuche en el Mapuclub.",
-    "source": "El Mostrador",
-    "date": "2026-12-14",
-    "url": "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/"
+    "title": "El Cultural reúne 21 lecturas para niñas, niños y jóvenes en diciembre",
+    "summary": "La revista española publicó una selección de libros para lectores de 3 a 15 años. Entre ellos está «Noche de Luna», un álbum ilustrado en que la Luna baja al jardín de un niño.",
+    "source": "El Cultural (El Español)",
+    "date": "2026-12-15",
+    "url": "https://www.elespanol.com/el-cultural/letras/infantil_y_juvenil/20261215/libros-infantiles-diciembre/1003744485768_0.html"
   },
   "anniversary": {
-    "title": "El 14 de diciembre murió el poeta Vicente Aleixandre",
-    "summary": "El poeta español, integrante de la Generación del 27, murió en Madrid el 14 de diciembre de 1984. Recibió el Nobel de Literatura en 1977 y solía organizar tertulias literarias en su casa.",
-    "source": "Instituto Cervantes",
-    "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/tetuan_vicente_aleixandre.htm"
+    "title": "El 15 de diciembre nació Pepo, creador de Condorito",
+    "summary": "René Ríos Boettiger nació en Concepción el 15 de diciembre de 1911. Su personaje Condorito apareció por primera vez en la revista «Okey» en 1949 y se hizo conocido en otros países de América Latina.",
+    "source": "Biblioteca Nacional de Chile",
+    "url": "https://www.bibliotecanacional.gob.cl/noticias/casa-museo-eduardo-frei-montalva-presenta-la-muestra-temporal-mi-vecino-pepo"
   },
   "recentNews": [
+    "https://www.elespanol.com/el-cultural/letras/infantil_y_juvenil/20261215/libros-infantiles-diciembre/1003744485768_0.html",
     "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/",
     "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
     "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
@@ -33,7 +34,6 @@
     "https://aquitedateamos.cl/libros-ciencia-y-musica-la-feria-del-libro-beauchef-continua-este-viernes-y-sabado-con-entrada-liberada/",
     "https://www.siempre.mx/2026/11/los-desafios-del-presente-marcaran-la-participacion-de-la-unam-en-la-fil-guadalajara-2026/",
     "https://www.latercera.com/publirreportajes/noticia/mas-de-55-millones-de-libros-y-160-bibliotecas-viva-leer-copec-se-consolida-como-uno-de-los-programas-de-fomento-lector-mas-grandes-de-chile/",
-    "https://www.excelsior.com.mx/cultura/italia-llevara-potencia-editorial-y-cultural-fil-guadalajara",
-    "https://www.estrellavalpo.cl/impresa/2026/11/24/full/cuerpo-principal/15/"
+    "https://www.excelsior.com.mx/cultura/italia-llevara-potencia-editorial-y-cultural-fil-guadalajara"
   ]
 }
