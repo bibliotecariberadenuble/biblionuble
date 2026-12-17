@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "news": {
-    "title": "Puerto Varas premia la escritura escolar en el concurso Cuento Varas",
-    "summary": "La premiación reunió a estudiantes de 15 establecimientos, además de quienes estudian en casa o rinden exámenes libres. El certamen reconoció cuentos en cinco categorías, con participación desde primero básico.",
-    "source": "El Heraldo Austral",
-    "date": "2026-12-16",
-    "url": "https://www.eha.cl/noticia/local/la-imaginacion-escolar-se-tomo-puerto-varas-en-la-premiacion-de-cuento-varas-2026"
+    "title": "Córdoba reúne libros en braille, con pictogramas y en audio",
+    "summary": "La primera Feria del Libro Accesible de Córdoba, Argentina, reunió a 68 expositores el 3 de diciembre. Hubo cuentos infantiles en braille, libros con pictogramas y audiolibros para acercar la lectura a personas con distintas necesidades.",
+    "source": "El País · América Futura",
+    "date": "2026-12-17",
+    "url": "https://elpais.com/america-futura/2026-12-17/leer-sin-barreras-la-feria-argentina-que-combate-la-brecha-de-libros-en-formato-accesible.html"
   },
   "anniversary": {
-    "title": "El 16 de diciembre nació la novelista Jane Austen",
-    "summary": "Jane Austen nació el 16 de diciembre de 1775 en Steventon, Inglaterra. Antes de publicar «Orgullo y prejuicio» en 1813, había titulado su primer borrador «Primeras impresiones».",
-    "source": "Museo Jane Austen’s House",
-    "url": "https://janeaustens.house/jane-austen/timeline/"
+    "title": "El 17 de diciembre murió Marguerite Yourcenar",
+    "summary": "La autora de «Memorias de Adriano» murió el 17 de diciembre de 1987 en Bar Harbor, Estados Unidos. En 1980 fue la primera mujer elegida para integrar la Academia Francesa.",
+    "source": "Archivos de la Legión de Honor de Francia",
+    "url": "https://archives.legiondhonneur.fr/decouvrir-apprendre/les-dossiers-de-la-grande-chancellerie/portraits-historiques-de-decores/marguerite-yourcenar"
   },
   "recentNews": [
+    "https://elpais.com/america-futura/2026-12-17/leer-sin-barreras-la-feria-argentina-que-combate-la-brecha-de-libros-en-formato-accesible.html",
     "https://www.eha.cl/noticia/local/la-imaginacion-escolar-se-tomo-puerto-varas-en-la-premiacion-de-cuento-varas-2026",
     "https://www.elespanol.com/el-cultural/letras/infantil_y_juvenil/20261215/libros-infantiles-diciembre/1003744485768_0.html",
     "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/",
@@ -33,7 +34,6 @@
     "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/",
     "https://efe.com/cultura/2026-11-29/colombia-declara-bien-cultural-maquina-escribir-garcia-marquez/",
     "https://aquitedateamos.cl/libros-ciencia-y-musica-la-feria-del-libro-beauchef-continua-este-viernes-y-sabado-con-entrada-liberada/",
-    "https://www.siempre.mx/2026/11/los-desafios-del-presente-marcaran-la-participacion-de-la-unam-en-la-fil-guadalajara-2026/",
-    "https://www.latercera.com/publirreportajes/noticia/mas-de-55-millones-de-libros-y-160-bibliotecas-viva-leer-copec-se-consolida-como-uno-de-los-programas-de-fomento-lector-mas-grandes-de-chile/"
+    "https://www.siempre.mx/2026/11/los-desafios-del-presente-marcaran-la-participacion-de-la-unam-en-la-fil-guadalajara-2026/"
   ]
 }
