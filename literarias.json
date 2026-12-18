@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "news": {
-    "title": "Córdoba reúne libros en braille, con pictogramas y en audio",
-    "summary": "La primera Feria del Libro Accesible de Córdoba, Argentina, reunió a 68 expositores el 3 de diciembre. Hubo cuentos infantiles en braille, libros con pictogramas y audiolibros para acercar la lectura a personas con distintas necesidades.",
-    "source": "El País · América Futura",
-    "date": "2026-12-17",
-    "url": "https://elpais.com/america-futura/2026-12-17/leer-sin-barreras-la-feria-argentina-que-combate-la-brecha-de-libros-en-formato-accesible.html"
+    "title": "Santiago en 100 Palabras abre su nueva convocatoria de cuentos breves",
+    "summary": "La edición número 26 del concurso parte con una jornada gratuita en la Plaza de Armas, donde el público podrá escribir sus cuentos en máquinas de escribir. El certamen recibe relatos de hasta 100 palabras hasta el 30 de abril de 2027.",
+    "source": "El Mostrador",
+    "date": "2026-12-18",
+    "url": "https://www.elmostrador.cl/cultura/agenda/2026/12/18/convocatoria-de-santiago-en-100-palabras/"
   },
   "anniversary": {
-    "title": "El 17 de diciembre murió Marguerite Yourcenar",
-    "summary": "La autora de «Memorias de Adriano» murió el 17 de diciembre de 1987 en Bar Harbor, Estados Unidos. En 1980 fue la primera mujer elegida para integrar la Academia Francesa.",
-    "source": "Archivos de la Legión de Honor de Francia",
-    "url": "https://archives.legiondhonneur.fr/decouvrir-apprendre/les-dossiers-de-la-grande-chancellerie/portraits-historiques-de-decores/marguerite-yourcenar"
+    "title": "El 18 de diciembre nació la escritora Lucía Baquedano",
+    "summary": "La autora de literatura infantil y juvenil nació el 18 de diciembre de 1938 en Pamplona, España. Escribió «Cinco panes de cebada» y recibió el Premio El Barco de Vapor en 1986 por «Fantasmas de día».",
+    "source": "Editorial SM",
+    "url": "https://es.literaturasm.com/autor/lucia-baquedano"
   },
   "recentNews": [
+    "https://www.elmostrador.cl/cultura/agenda/2026/12/18/convocatoria-de-santiago-en-100-palabras/",
     "https://elpais.com/america-futura/2026-12-17/leer-sin-barreras-la-feria-argentina-que-combate-la-brecha-de-libros-en-formato-accesible.html",
     "https://www.eha.cl/noticia/local/la-imaginacion-escolar-se-tomo-puerto-varas-en-la-premiacion-de-cuento-varas-2026",
     "https://www.elespanol.com/el-cultural/letras/infantil_y_juvenil/20261215/libros-infantiles-diciembre/1003744485768_0.html",
@@ -33,7 +34,6 @@
     "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html",
     "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/",
     "https://efe.com/cultura/2026-11-29/colombia-declara-bien-cultural-maquina-escribir-garcia-marquez/",
-    "https://aquitedateamos.cl/libros-ciencia-y-musica-la-feria-del-libro-beauchef-continua-este-viernes-y-sabado-con-entrada-liberada/",
-    "https://www.siempre.mx/2026/11/los-desafios-del-presente-marcaran-la-participacion-de-la-unam-en-la-fil-guadalajara-2026/"
+    "https://aquitedateamos.cl/libros-ciencia-y-musica-la-feria-del-libro-beauchef-continua-este-viernes-y-sabado-con-entrada-liberada/"
   ]
 }
