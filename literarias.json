@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "news": {
-    "title": "Buenos Aires lleva los libros a la calle en la Noche de las Librerías",
-    "summary": "La avenida Corrientes se convierte en un paseo peatonal durante una jornada con más de 70 actividades gratuitas. Habrá talleres para niñas, niños y jóvenes, además de espacios dedicados a las historietas y los libros ilustrados.",
-    "source": "Ciudad Capital",
-    "date": "2026-12-19",
-    "url": "https://ciudadcapital.com.ar/2026/12/19/la-noche-de-las-librerias-2026-llega-a-buenos-aires-con-mas-de-70-actividades-gratuitas/"
+    "title": "Abre una biblioteca pública inclusiva en la Teletón de Ñuble",
+    "summary": "La nueva biblioteca de Chillán reúne cerca de mil títulos, con especial énfasis en literatura infantil y juvenil. Pacientes y sus familias pueden inscribirse gratis y pedir libros prestados para llevar a casa.",
+    "source": "Sistema Nacional de Bibliotecas Públicas",
+    "date": "2026-12-18",
+    "url": "https://www.bibliotecaspublicas.gob.cl/noticias/con-foco-en-la-inclusion-y-el-derecho-la-lectura-abre-la-nueva-biblioteca-publica-en-el"
   },
   "anniversary": {
-    "title": "El 19 de diciembre se publicó «Cuento de Navidad» de Charles Dickens",
-    "summary": "La novela corta protagonizada por Ebenezer Scrooge apareció el 19 de diciembre de 1843. Tuvo tanto éxito que se reimprimió varias veces en los meses siguientes.",
-    "source": "Bibliotecas de la Universidad del Norte de Texas",
-    "url": "https://exhibits.library.unt.edu/es/coleccion-victoriana-vann/dickens-navidad/"
+    "title": "Se cumplen 110 años del nacimiento de Gonzalo Rojas",
+    "summary": "El poeta chileno nació en Lebu el 20 de diciembre de 1916. Publicó «Contra la muerte» en 1964 y obtuvo el Premio Cervantes de 2003.",
+    "source": "Memoria Chilena · Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3443.html"
   },
   "recentNews": [
+    "https://www.bibliotecaspublicas.gob.cl/noticias/con-foco-en-la-inclusion-y-el-derecho-la-lectura-abre-la-nueva-biblioteca-publica-en-el",
     "https://ciudadcapital.com.ar/2026/12/19/la-noche-de-las-librerias-2026-llega-a-buenos-aires-con-mas-de-70-actividades-gratuitas/",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/18/convocatoria-de-santiago-en-100-palabras/",
     "https://elpais.com/america-futura/2026-12-17/leer-sin-barreras-la-feria-argentina-que-combate-la-brecha-de-libros-en-formato-accesible.html",
@@ -33,7 +34,6 @@
     "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas",
     "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades",
     "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html",
-    "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/",
-    "https://efe.com/cultura/2026-11-29/colombia-declara-bien-cultural-maquina-escribir-garcia-marquez/"
+    "https://elcabildo.mx/isabel-allende-presenta-en-la-fil-su-nueva-novela/"
   ]
 }
