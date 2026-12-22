@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "news": {
-    "title": "Bibliotecas australianas invitan a leer durante las vacaciones",
-    "summary": "En Greater Dandenong, niñas y niños de 4 a 12 años pueden sumarse a un desafío gratuito de lectura hasta el 31 de enero. Además de los libros que leen, pueden registrar audiolibros y cuentos que alguien les lee en voz alta.",
-    "source": "Municipalidad de Greater Dandenong (Australia)",
+    "title": "Estudiante de Pinto gana concurso literario juvenil en la categoría de enseñanza básica",
+    "summary": "Una estudiante de 8° básico del Colegio Francisco de Asís de Pinto obtuvo el primer lugar de su categoría con el poema «Olor a libros». El concurso de la Red Irarrázaval recibió 1.505 cuentos y poemas de escolares de todo Chile.",
+    "source": "Fundación Irarrázaval",
     "date": "2026-12-21",
-    "url": "https://www.greaterdandenong.vic.gov.au/read-more-summer-chance-win-brand-new-bike"
+    "url": "https://www.fira.cl/vida-de-la-red/noticias/estudiantes/ya-tenemos-ganadores-del-concurso-literario-juvenil-red-irarrazaval-2026"
   },
   "anniversary": {
-    "title": "Se cumplen 105 años del nacimiento de Augusto Monterroso",
-    "summary": "El escritor guatemalteco nació el 21 de diciembre de 1921 en Tegucigalpa, Honduras. En su primer libro, publicado en 1959, apareció «El dinosaurio», un cuento de apenas siete palabras.",
-    "source": "Centro Virtual Cervantes · Instituto Cervantes",
-    "url": "https://cvc.cervantes.es/actcult/monterroso/biografia.htm"
+    "title": "El 22 de diciembre murió Gustavo Adolfo Bécquer",
+    "summary": "El poeta y narrador español falleció en Madrid el 22 de diciembre de 1870. Sus amigos publicaron sus escritos después de su muerte, y hoy es recordado por sus «Rimas» y «Leyendas».",
+    "source": "Centro Andaluz de las Letras · Junta de Andalucía",
+    "url": "https://www.juntadeandalucia.es/aaiicc/caletras/libros/breve-antologia-0"
   },
   "recentNews": [
+    "https://www.fira.cl/vida-de-la-red/noticias/estudiantes/ya-tenemos-ganadores-del-concurso-literario-juvenil-red-irarrazaval-2026",
     "https://www.greaterdandenong.vic.gov.au/read-more-summer-chance-win-brand-new-bike",
     "https://www.bibliotecaspublicas.gob.cl/noticias/con-foco-en-la-inclusion-y-el-derecho-la-lectura-abre-la-nueva-biblioteca-publica-en-el",
     "https://ciudadcapital.com.ar/2026/12/19/la-noche-de-las-librerias-2026-llega-a-buenos-aires-con-mas-de-70-actividades-gratuitas/",
@@ -33,7 +34,6 @@
     "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/",
     "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/",
     "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas",
-    "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades",
-    "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html"
+    "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades"
   ]
 }
