@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "news": {
-    "title": "Estudiante de Pinto gana concurso literario juvenil en la categoría de enseñanza básica",
-    "summary": "Una estudiante de 8° básico del Colegio Francisco de Asís de Pinto obtuvo el primer lugar de su categoría con el poema «Olor a libros». El concurso de la Red Irarrázaval recibió 1.505 cuentos y poemas de escolares de todo Chile.",
-    "source": "Fundación Irarrázaval",
-    "date": "2026-12-21",
-    "url": "https://www.fira.cl/vida-de-la-red/noticias/estudiantes/ya-tenemos-ganadores-del-concurso-literario-juvenil-red-irarrazaval-2026"
+    "title": "España incorpora el archivo de Ana María Matute al patrimonio público",
+    "summary": "El Ministerio de Cultura de España adquirió el archivo personal de la escritora Ana María Matute. Entre los documentos hay cartas, dibujos y el manuscrito de «Paraíso inhabitado», con correcciones de puño y letra de la autora.",
+    "source": "Ministerio de Cultura de España",
+    "date": "2026-12-22",
+    "url": "https://www.cultura.gob.es/actualidad/2026/12/261222-adquisicion-fondo-ana-maria-matute.html"
   },
   "anniversary": {
-    "title": "El 22 de diciembre murió Gustavo Adolfo Bécquer",
-    "summary": "El poeta y narrador español falleció en Madrid el 22 de diciembre de 1870. Sus amigos publicaron sus escritos después de su muerte, y hoy es recordado por sus «Rimas» y «Leyendas».",
+    "title": "Se cumplen 145 años del nacimiento de Juan Ramón Jiménez",
+    "summary": "El poeta español nació en Moguer el 23 de diciembre de 1881. Escribió «Platero y yo» y recibió el Premio Nobel de Literatura en 1956.",
     "source": "Centro Andaluz de las Letras · Junta de Andalucía",
-    "url": "https://www.juntadeandalucia.es/aaiicc/caletras/libros/breve-antologia-0"
+    "url": "https://www.juntadeandalucia.es/aaiicc/caletras/libros/platero-y-yo"
   },
   "recentNews": [
+    "https://www.cultura.gob.es/actualidad/2026/12/261222-adquisicion-fondo-ana-maria-matute.html",
     "https://www.fira.cl/vida-de-la-red/noticias/estudiantes/ya-tenemos-ganadores-del-concurso-literario-juvenil-red-irarrazaval-2026",
     "https://www.greaterdandenong.vic.gov.au/read-more-summer-chance-win-brand-new-bike",
     "https://www.bibliotecaspublicas.gob.cl/noticias/con-foco-en-la-inclusion-y-el-derecho-la-lectura-abre-la-nueva-biblioteca-publica-en-el",
@@ -33,7 +34,6 @@
     "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados",
     "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/",
     "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/",
-    "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas",
-    "https://www.tvn.cl/hora-25/literatura/feria-del-libro-la-cruz-2026-cinco-dias-de-literatura-y-actividades"
+    "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas"
   ]
 }
