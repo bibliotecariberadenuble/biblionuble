@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "news": {
-    "title": "España incorpora el archivo de Ana María Matute al patrimonio público",
-    "summary": "El Ministerio de Cultura de España adquirió el archivo personal de la escritora Ana María Matute. Entre los documentos hay cartas, dibujos y el manuscrito de «Paraíso inhabitado», con correcciones de puño y letra de la autora.",
-    "source": "Ministerio de Cultura de España",
-    "date": "2026-12-22",
-    "url": "https://www.cultura.gob.es/actualidad/2026/12/261222-adquisicion-fondo-ana-maria-matute.html"
+    "title": "Un proyecto lector reúne a 450 niñas y niños de Limache, Olmué y Quillota",
+    "summary": "Estudiantes de escuelas públicas participaron en lecturas y actividades teatrales inspiradas en dos libros de la ilustradora Rina Letelier. En los talleres crearon sus propias historias y las acompañaron con dibujos.",
+    "source": "El Observador",
+    "date": "2026-12-23",
+    "url": "https://www.observador.cl/proyecto-de-lectura-beneficio-a-450-ninos-de-limache-olmue-y-quillota/"
   },
   "anniversary": {
-    "title": "Se cumplen 145 años del nacimiento de Juan Ramón Jiménez",
-    "summary": "El poeta español nació en Moguer el 23 de diciembre de 1881. Escribió «Platero y yo» y recibió el Premio Nobel de Literatura en 1956.",
-    "source": "Centro Andaluz de las Letras · Junta de Andalucía",
-    "url": "https://www.juntadeandalucia.es/aaiicc/caletras/libros/platero-y-yo"
+    "title": "El 24 de diciembre nació el poeta Mario Santiago Papasquiaro",
+    "summary": "El autor de «Beso eterno» nació en Ciudad de México el 24 de diciembre de 1953. En 1975 fundó el movimiento poético infrarrealista junto al escritor chileno Roberto Bolaño y otros poetas.",
+    "source": "Enciclopedia de la Literatura en México",
+    "url": "https://www.elem.mx/autor/datos/2160"
   },
   "recentNews": [
+    "https://www.observador.cl/proyecto-de-lectura-beneficio-a-450-ninos-de-limache-olmue-y-quillota/",
     "https://www.cultura.gob.es/actualidad/2026/12/261222-adquisicion-fondo-ana-maria-matute.html",
     "https://www.fira.cl/vida-de-la-red/noticias/estudiantes/ya-tenemos-ganadores-del-concurso-literario-juvenil-red-irarrazaval-2026",
     "https://www.greaterdandenong.vic.gov.au/read-more-summer-chance-win-brand-new-bike",
@@ -33,7 +34,6 @@
     "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/",
     "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados",
     "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/",
-    "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/",
-    "https://www.desdecantabria.com/noticias/renedo-acoge-la-inauguracion-de-la-biblioteca-itinerante-palabras-ilustradas"
+    "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/"
   ]
 }
