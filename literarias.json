@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "news": {
-    "title": "Un proyecto lector reúne a 450 niñas y niños de Limache, Olmué y Quillota",
-    "summary": "Estudiantes de escuelas públicas participaron en lecturas y actividades teatrales inspiradas en dos libros de la ilustradora Rina Letelier. En los talleres crearon sus propias historias y las acompañaron con dibujos.",
-    "source": "El Observador",
-    "date": "2026-12-23",
-    "url": "https://www.observador.cl/proyecto-de-lectura-beneficio-a-450-ninos-de-limache-olmue-y-quillota/"
+    "title": "Las bibliotecas de Madrid recomiendan 28 libros para Navidad",
+    "summary": "La guía navideña de las bibliotecas municipales ofrece lecturas organizadas por edad. Entre las recomendaciones infantiles hay álbumes ilustrados, aventuras y una adaptación del clásico navideño de Charles Dickens.",
+    "source": "Europa Press",
+    "date": "2026-12-25",
+    "url": "https://www.europapress.es/madrid/noticia-dickens-agatha-christie-28-libros-disfrutar-navidad-mano-bibliotecas-municipales-madrid-20261225084552.html"
   },
   "anniversary": {
-    "title": "El 24 de diciembre nació el poeta Mario Santiago Papasquiaro",
-    "summary": "El autor de «Beso eterno» nació en Ciudad de México el 24 de diciembre de 1953. En 1975 fundó el movimiento poético infrarrealista junto al escritor chileno Roberto Bolaño y otros poetas.",
-    "source": "Enciclopedia de la Literatura en México",
-    "url": "https://www.elem.mx/autor/datos/2160"
+    "title": "El 25 de diciembre falleció el poeta mexicano Xavier Villaurrutia",
+    "summary": "El escritor murió en Ciudad de México el 25 de diciembre de 1950. Además de escribir teatro y crítica literaria, publicó poemarios como «Nostalgia de la muerte» y «Décima muerte».",
+    "source": "PoéticaSonora MX · UNAM",
+    "url": "https://poeticasonora.unam.mx/rda/entidad/10"
   },
   "recentNews": [
+    "https://www.europapress.es/madrid/noticia-dickens-agatha-christie-28-libros-disfrutar-navidad-mano-bibliotecas-municipales-madrid-20261225084552.html",
     "https://www.observador.cl/proyecto-de-lectura-beneficio-a-450-ninos-de-limache-olmue-y-quillota/",
     "https://www.cultura.gob.es/actualidad/2026/12/261222-adquisicion-fondo-ana-maria-matute.html",
     "https://www.fira.cl/vida-de-la-red/noticias/estudiantes/ya-tenemos-ganadores-del-concurso-literario-juvenil-red-irarrazaval-2026",
@@ -33,7 +34,6 @@
     "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia",
     "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/",
     "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados",
-    "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/",
-    "https://tierramarillano.cl/newweb/2026/12/04/talento-escolar-brilla-en-la-23a-edicion-de-cuentos-breves-del-norte-de-chile-con-el-impulso-de-pucobre/"
+    "https://www.rtve.es/play/audios/la-sala-rne/irresponsables-marta-poveda-angy-gernandez-festival-cuentos-silos-ferias-torno-cofae-05-12-26/17345450/"
   ]
 }
