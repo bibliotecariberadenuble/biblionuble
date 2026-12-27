@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "news": {
-    "title": "Historias de Nuestra Tierra anuncia sus ganadores tras recibir 6.929 obras",
-    "summary": "El concurso reunió cuentos, poemas y dibujos sobre la vida rural chilena de participantes de todo el país. Los trabajos ganadores se publicarán en un libro que se distribuirá en colegios y bibliotecas.",
-    "source": "Radio Polar",
-    "date": "2026-12-26",
-    "url": "https://www.radiopolar.com/fucoa-anuncia-ganadores-concurso-historias-tierra-2026"
+    "title": "Un libro reúne los recuerdos de George Orwell como librero",
+    "summary": "La editorial española El Desvelo publicó «Recuerdos de una librería», un volumen que reúne cinco textos breves de George Orwell. En el ensayo que da título al libro, el autor cuenta cómo era trabajar en una librería de segunda mano en el Londres de los años treinta.",
+    "source": "Agencia EFE",
+    "date": "2026-12-27",
+    "url": "https://efe.com/cultura/2026-12-27/george-orwell-librero/"
   },
   "anniversary": {
-    "title": "El 26 de diciembre nació el escritor Alejo Carpentier",
-    "summary": "El escritor cubano nació el 26 de diciembre de 1904. Además de trabajar como periodista y musicólogo, escribió novelas como «El reino de este mundo».",
-    "source": "Instituto Cervantes",
-    "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/creadores/argel_alejo_carpentier.htm"
+    "title": "El 27 de diciembre se estrenó «Peter Pan» en el teatro",
+    "summary": "La obra de James Matthew Barrie tuvo su primera función en Londres el 27 de diciembre de 1904. El escritor escocés adaptó la historia para su novela «Peter y Wendy», publicada en 1911.",
+    "source": "Future Museum (Escocia)",
+    "url": "https://www.futuremuseum.co.uk/collections/people/key-people/writers-poets/jm-barrie"
   },
   "recentNews": [
+    "https://efe.com/cultura/2026-12-27/george-orwell-librero/",
     "https://www.radiopolar.com/fucoa-anuncia-ganadores-concurso-historias-tierra-2026",
     "https://www.europapress.es/madrid/noticia-dickens-agatha-christie-28-libros-disfrutar-navidad-mano-bibliotecas-municipales-madrid-20261225084552.html",
     "https://www.observador.cl/proyecto-de-lectura-beneficio-a-450-ninos-de-limache-olmue-y-quillota/",
@@ -33,7 +34,6 @@
     "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
     "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para",
     "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia",
-    "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/",
-    "https://www.24horas.cl/actualidad/nacional/la-furia-del-libro-de-verano-2026-anuncia-sus-invitados"
+    "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/"
   ]
 }
