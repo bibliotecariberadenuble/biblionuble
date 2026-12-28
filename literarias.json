@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "news": {
-    "title": "Un libro reúne los recuerdos de George Orwell como librero",
-    "summary": "La editorial española El Desvelo publicó «Recuerdos de una librería», un volumen que reúne cinco textos breves de George Orwell. En el ensayo que da título al libro, el autor cuenta cómo era trabajar en una librería de segunda mano en el Londres de los años treinta.",
-    "source": "Agencia EFE",
+    "title": "Ana María Sepúlveda presenta su nuevo poemario en Puerto Montt",
+    "summary": "La autora presentará «Estivando mi invierno» el 28 de diciembre en la Casa Pauly, con entrada liberada. El libro reúne 63 poemas en los que aparecen la lluvia, los bosques y el mar del sur de Chile.",
+    "source": "Frutillar Hoy",
     "date": "2026-12-27",
-    "url": "https://efe.com/cultura/2026-12-27/george-orwell-librero/"
+    "url": "https://frutillarhoy.cl/eventos/poemario-estivando-mi-invierno-casa-pauly"
   },
   "anniversary": {
-    "title": "El 27 de diciembre se estrenó «Peter Pan» en el teatro",
-    "summary": "La obra de James Matthew Barrie tuvo su primera función en Londres el 27 de diciembre de 1904. El escritor escocés adaptó la historia para su novela «Peter y Wendy», publicada en 1911.",
-    "source": "Future Museum (Escocia)",
-    "url": "https://www.futuremuseum.co.uk/collections/people/key-people/writers-poets/jm-barrie"
+    "title": "El 28 de diciembre se celebra el Día del Escritor en Chile",
+    "summary": "La Sociedad de Escritoras y Escritores de Chile instauró esta fecha en 1931. La jornada reconoce el aporte de las autoras y los autores a la memoria y la cultura del país.",
+    "source": "Cámara Chilena del Libro",
+    "url": "https://camaradellibro.cl/dia-del-escritor-una-jornada-para-reconocer-la-creacion-literaria-y-su-aporte-a-la-cultura/"
   },
   "recentNews": [
+    "https://frutillarhoy.cl/eventos/poemario-estivando-mi-invierno-casa-pauly",
     "https://efe.com/cultura/2026-12-27/george-orwell-librero/",
     "https://www.radiopolar.com/fucoa-anuncia-ganadores-concurso-historias-tierra-2026",
     "https://www.europapress.es/madrid/noticia-dickens-agatha-christie-28-libros-disfrutar-navidad-mano-bibliotecas-municipales-madrid-20261225084552.html",
@@ -33,7 +34,6 @@
     "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
     "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para",
-    "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia",
-    "https://ecodezaragoza.tv/cuentos-y-magia-navidena-en-la-biblioteca-infantil-de-cuarte-de-huerva-con-la-familia-de-basilia/"
+    "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia"
   ]
 }
