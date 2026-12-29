@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "news": {
-    "title": "Ana María Sepúlveda presenta su nuevo poemario en Puerto Montt",
-    "summary": "La autora presentará «Estivando mi invierno» el 28 de diciembre en la Casa Pauly, con entrada liberada. El libro reúne 63 poemas en los que aparecen la lluvia, los bosques y el mar del sur de Chile.",
-    "source": "Frutillar Hoy",
-    "date": "2026-12-27",
-    "url": "https://frutillarhoy.cl/eventos/poemario-estivando-mi-invierno-casa-pauly"
+    "title": "Una donación suma 121 publicaciones a la biblioteca de Tui",
+    "summary": "La biblioteca municipal de Tui, en Galicia, recibió una colección de la familia Álvarez que reúne obras de varias generaciones. El equipo catalogará las publicaciones para que el público pueda consultarlas.",
+    "source": "Cadena SER · Baixo Miño",
+    "date": "2026-12-29",
+    "url": "https://cadenaser.com/galicia/2026/12/29/la-biblioteca-de-tui-recibe-una-donacion-de-la-coleccion-bibliografica-de-la-familia-alvarez-ser-baixo-mino/"
   },
   "anniversary": {
-    "title": "El 28 de diciembre se celebra el Día del Escritor en Chile",
-    "summary": "La Sociedad de Escritoras y Escritores de Chile instauró esta fecha en 1931. La jornada reconoce el aporte de las autoras y los autores a la memoria y la cultura del país.",
-    "source": "Cámara Chilena del Libro",
-    "url": "https://camaradellibro.cl/dia-del-escritor-una-jornada-para-reconocer-la-creacion-literaria-y-su-aporte-a-la-cultura/"
+    "title": "Se cumplen 100 años de la muerte de Rainer Maria Rilke",
+    "summary": "El poeta de lengua alemana murió en Suiza el 29 de diciembre de 1926. Entre sus obras destacan «Elegías de Duino» y «Cartas a un joven poeta».",
+    "source": "Enciclopedia de la Literatura en México",
+    "url": "https://www.elem.mx/autor/datos/15214"
   },
   "recentNews": [
+    "https://cadenaser.com/galicia/2026/12/29/la-biblioteca-de-tui-recibe-una-donacion-de-la-coleccion-bibliografica-de-la-familia-alvarez-ser-baixo-mino/",
     "https://frutillarhoy.cl/eventos/poemario-estivando-mi-invierno-casa-pauly",
     "https://efe.com/cultura/2026-12-27/george-orwell-librero/",
     "https://www.radiopolar.com/fucoa-anuncia-ganadores-concurso-historias-tierra-2026",
@@ -33,7 +34,6 @@
     "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
     "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
-    "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para",
-    "https://pindoor.cl/blog/filva-2026-feria-internacional-libro-valparaiso-guia"
+    "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para"
   ]
 }
