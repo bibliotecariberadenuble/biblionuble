@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "news": {
-    "title": "Una donación suma 121 publicaciones a la biblioteca de Tui",
-    "summary": "La biblioteca municipal de Tui, en Galicia, recibió una colección de la familia Álvarez que reúne obras de varias generaciones. El equipo catalogará las publicaciones para que el público pueda consultarlas.",
-    "source": "Cadena SER · Baixo Miño",
-    "date": "2026-12-29",
-    "url": "https://cadenaser.com/galicia/2026/12/29/la-biblioteca-de-tui-recibe-una-donacion-de-la-coleccion-bibliografica-de-la-familia-alvarez-ser-baixo-mino/"
+    "title": "Un fotolibro retrata la vida rural en la Patagonia chilena",
+    "summary": "Aurora Rojas Briceño presenta «La tierra a la que vine no tiene primavera» el 30 de diciembre en la galería FLACH de Santiago. El libro combina fotos de archivo y actuales para contar cómo viven quienes cuidan el ganado en sectores apartados de la Patagonia.",
+    "source": "El Mostrador Cultura",
+    "date": "2026-12-30",
+    "url": "https://www.elmostrador.cl/cultura/agenda/2026/12/30/presentacion-de-fotolibro-la-tierra-a-la-que-vine-no-tiene-primavera/"
   },
   "anniversary": {
-    "title": "Se cumplen 100 años de la muerte de Rainer Maria Rilke",
-    "summary": "El poeta de lengua alemana murió en Suiza el 29 de diciembre de 1926. Entre sus obras destacan «Elegías de Duino» y «Cartas a un joven poeta».",
-    "source": "Enciclopedia de la Literatura en México",
-    "url": "https://www.elem.mx/autor/datos/15214"
+    "title": "El 30 de diciembre nació Rudyard Kipling, autor de «El libro de la selva»",
+    "summary": "El escritor británico nació el 30 de diciembre de 1865 en Bombay, hoy Mumbai, India. Escribió cuentos, poemas y novelas, y recibió el Premio Nobel de Literatura en 1907.",
+    "source": "Penguin Random House Southeast Asia",
+    "url": "https://www.penguin.sg/book_author/rudyard-kipling/"
   },
   "recentNews": [
+    "https://www.elmostrador.cl/cultura/agenda/2026/12/30/presentacion-de-fotolibro-la-tierra-a-la-que-vine-no-tiene-primavera/",
     "https://cadenaser.com/galicia/2026/12/29/la-biblioteca-de-tui-recibe-una-donacion-de-la-coleccion-bibliografica-de-la-familia-alvarez-ser-baixo-mino/",
     "https://frutillarhoy.cl/eventos/poemario-estivando-mi-invierno-casa-pauly",
     "https://efe.com/cultura/2026-12-27/george-orwell-librero/",
@@ -33,7 +34,6 @@
     "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
     "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
     "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
-    "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/",
-    "https://www.unesco.org/es/articles/unesco-presento-en-la-fil-guadalajara-evidencia-de-primarias-en-siete-estados-de-mexico-para"
+    "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/"
   ]
 }
