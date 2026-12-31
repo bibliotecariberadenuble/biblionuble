@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "news": {
-    "title": "Un fotolibro retrata la vida rural en la Patagonia chilena",
-    "summary": "Aurora Rojas Briceño presenta «La tierra a la que vine no tiene primavera» el 30 de diciembre en la galería FLACH de Santiago. El libro combina fotos de archivo y actuales para contar cómo viven quienes cuidan el ganado en sectores apartados de la Patagonia.",
-    "source": "El Mostrador Cultura",
-    "date": "2026-12-30",
-    "url": "https://www.elmostrador.cl/cultura/agenda/2026/12/30/presentacion-de-fotolibro-la-tierra-a-la-que-vine-no-tiene-primavera/"
+    "title": "Barbastro abre su certamen literario con un premio de narrativa escolar",
+    "summary": "La ciudad española de Barbastro abrió su certamen de 2027, con premios de novela, poesía y relato breve. El plazo del concurso de narrativa escolar se extiende hasta el 8 de marzo.",
+    "source": "El Cruzado",
+    "date": "2026-12-31",
+    "url": "https://www.elcruzado.es/el-certamen-literario-2027-cuyo-fallo-se-conocera-el-9-de-abril-ya-ha-abierto-su-convocatoria/"
   },
   "anniversary": {
-    "title": "El 30 de diciembre nació Rudyard Kipling, autor de «El libro de la selva»",
-    "summary": "El escritor británico nació el 30 de diciembre de 1865 en Bombay, hoy Mumbai, India. Escribió cuentos, poemas y novelas, y recibió el Premio Nobel de Literatura en 1907.",
-    "source": "Penguin Random House Southeast Asia",
-    "url": "https://www.penguin.sg/book_author/rudyard-kipling/"
+    "title": "El 31 de diciembre nació Horacio Quiroga, autor de «Cuentos de la selva»",
+    "summary": "El escritor uruguayo nació en Salto el 31 de diciembre de 1878. En 1918 publicó «Cuentos de la selva», un libro de relatos infantiles protagonizados por animales.",
+    "source": "Biblioteca del Poder Legislativo de Uruguay",
+    "url": "https://omeka.parlamento.gub.uy/omeka-s/s/biobibliografias/item/3423"
   },
   "recentNews": [
+    "https://www.elcruzado.es/el-certamen-literario-2027-cuyo-fallo-se-conocera-el-9-de-abril-ya-ha-abierto-su-convocatoria/",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/30/presentacion-de-fotolibro-la-tierra-a-la-que-vine-no-tiene-primavera/",
     "https://cadenaser.com/galicia/2026/12/29/la-biblioteca-de-tui-recibe-una-donacion-de-la-coleccion-bibliografica-de-la-familia-alvarez-ser-baixo-mino/",
     "https://frutillarhoy.cl/eventos/poemario-estivando-mi-invierno-casa-pauly",
@@ -33,7 +34,6 @@
     "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/",
     "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
     "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
-    "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso",
-    "https://www.elmostrador.cl/cultura/agenda/2026/12/10/xi-feria-internacional-del-libro-de-valparaiso/"
+    "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso"
   ]
 }
