@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "news": {
-    "title": "Barbastro abre su certamen literario con un premio de narrativa escolar",
-    "summary": "La ciudad española de Barbastro abrió su certamen de 2027, con premios de novela, poesía y relato breve. El plazo del concurso de narrativa escolar se extiende hasta el 8 de marzo.",
-    "source": "El Cruzado",
+    "title": "La biblioteca pública de Portezuelo renovará su mobiliario",
+    "summary": "Portezuelo, en Ñuble, recibirá más de $47 millones para renovar el mobiliario de su biblioteca pública. La iniciativa es parte de 14 proyectos financiados para mejorar bibliotecas municipales en seis regiones de Chile.",
+    "source": "Sistema Nacional de Bibliotecas Públicas",
     "date": "2026-12-31",
-    "url": "https://www.elcruzado.es/el-certamen-literario-2027-cuyo-fallo-se-conocera-el-9-de-abril-ya-ha-abierto-su-convocatoria/"
+    "url": "https://www.bibliotecaspublicas.gob.cl/noticias/fondo-pmi-de-bibliotecas-publicas-financia-14-proyectos-de-la-lista-de-espera-en-seis"
   },
   "anniversary": {
-    "title": "El 31 de diciembre nació Horacio Quiroga, autor de «Cuentos de la selva»",
-    "summary": "El escritor uruguayo nació en Salto el 31 de diciembre de 1878. En 1918 publicó «Cuentos de la selva», un libro de relatos infantiles protagonizados por animales.",
-    "source": "Biblioteca del Poder Legislativo de Uruguay",
-    "url": "https://omeka.parlamento.gub.uy/omeka-s/s/biobibliografias/item/3423"
+    "title": "El 1 de enero de 1818 se publicó «Frankenstein»",
+    "summary": "La primera edición de la novela de Mary Shelley se publicó en Londres. Salió en tres volúmenes y sin el nombre de la autora en la portada.",
+    "source": "Shelley-Godwin Archive",
+    "url": "https://shelleygodwinarchive.org/contents/frankenstein/frankenstein-chronology/"
   },
   "recentNews": [
+    "https://www.bibliotecaspublicas.gob.cl/noticias/fondo-pmi-de-bibliotecas-publicas-financia-14-proyectos-de-la-lista-de-espera-en-seis",
     "https://www.elcruzado.es/el-certamen-literario-2027-cuyo-fallo-se-conocera-el-9-de-abril-ya-ha-abierto-su-convocatoria/",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/30/presentacion-de-fotolibro-la-tierra-a-la-que-vine-no-tiene-primavera/",
     "https://cadenaser.com/galicia/2026/12/29/la-biblioteca-de-tui-recibe-una-donacion-de-la-coleccion-bibliografica-de-la-familia-alvarez-ser-baixo-mino/",
@@ -33,7 +34,6 @@
     "https://www.elespanol.com/el-cultural/letras/infantil_y_juvenil/20261215/libros-infantiles-diciembre/1003744485768_0.html",
     "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/",
     "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
-    "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el",
-    "https://www.culturarecreacionydeporte.gov.co/es/noticias/navidad-en-palabras-e-imagenes-biblored-abre-concurso"
+    "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el"
   ]
 }
