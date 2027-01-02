@@ -1,19 +1,20 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "news": {
-    "title": "La biblioteca pública de Portezuelo renovará su mobiliario",
-    "summary": "Portezuelo, en Ñuble, recibirá más de $47 millones para renovar el mobiliario de su biblioteca pública. La iniciativa es parte de 14 proyectos financiados para mejorar bibliotecas municipales en seis regiones de Chile.",
-    "source": "Sistema Nacional de Bibliotecas Públicas",
-    "date": "2026-12-31",
-    "url": "https://www.bibliotecaspublicas.gob.cl/noticias/fondo-pmi-de-bibliotecas-publicas-financia-14-proyectos-de-la-lista-de-espera-en-seis"
+    "title": "España celebra el centenario de la Generación del 27",
+    "summary": "En 2027, España conmemora los cien años del encuentro que reunió en Sevilla a poetas como Federico García Lorca y Rafael Alberti. El programa incluye recitales, exposiciones y nuevas ediciones de libros.",
+    "source": "El Cultural",
+    "date": "2027-01-02",
+    "url": "https://www.elespanol.com/el-cultural/letras/20270102/generacion-cumple-siglo-mezcla-perfecta-tradicion-vanguardia/1003744504273_0.html"
   },
   "anniversary": {
-    "title": "El 1 de enero de 1818 se publicó «Frankenstein»",
-    "summary": "La primera edición de la novela de Mary Shelley se publicó en Londres. Salió en tres volúmenes y sin el nombre de la autora en la portada.",
-    "source": "Shelley-Godwin Archive",
-    "url": "https://shelleygodwinarchive.org/contents/frankenstein/frankenstein-chronology/"
+    "title": "El 2 de enero de 1948 murió Vicente Huidobro",
+    "summary": "El poeta chileno y autor de «Altazor» falleció en Cartagena. Memoria Chilena reúne primeras ediciones digitalizadas de sus libros y enlaza a un especial para niñas y niños.",
+    "source": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-545924.html"
   },
   "recentNews": [
+    "https://www.elespanol.com/el-cultural/letras/20270102/generacion-cumple-siglo-mezcla-perfecta-tradicion-vanguardia/1003744504273_0.html",
     "https://www.bibliotecaspublicas.gob.cl/noticias/fondo-pmi-de-bibliotecas-publicas-financia-14-proyectos-de-la-lista-de-espera-en-seis",
     "https://www.elcruzado.es/el-certamen-literario-2027-cuyo-fallo-se-conocera-el-9-de-abril-ya-ha-abierto-su-convocatoria/",
     "https://www.elmostrador.cl/cultura/agenda/2026/12/30/presentacion-de-fotolibro-la-tierra-a-la-que-vine-no-tiene-primavera/",
@@ -33,7 +34,6 @@
     "https://www.eha.cl/noticia/local/la-imaginacion-escolar-se-tomo-puerto-varas-en-la-premiacion-de-cuento-varas-2026",
     "https://www.elespanol.com/el-cultural/letras/infantil_y_juvenil/20261215/libros-infantiles-diciembre/1003744485768_0.html",
     "https://www.elmostrador.cl/cultura/2026/12/14/a-35-anos-de-libreria-crisis-marilen-llancaqueo-ojala-hubiesen-mas-librerias-y-menos-farmacias/",
-    "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html",
-    "https://www.bibliotecanacional.gob.cl/noticias/biblioteca-nacional-inaugura-exposicion-companeros-incognitos-huellas-de-animales-en-el"
+    "https://www.eldiario.es/comunitat-valenciana/eldiario-de-la-cultura/borja-segura-guanya-ix-premi-lletraferit-amb-novel-parpella-tres-ulls_132_13732780.html"
   ]
 }
